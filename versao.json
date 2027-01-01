@@ -1,7 +1,7 @@
 {
- "versao": "2.2",
- "arquivo": "versoes/Rally-Ponto-Cego-2.2.apk",
+ "versao": "2.3",
+ "arquivo": "versoes/Rally-Ponto-Cego-2.3.apk",
  "tamanho": 1470916,
- "sha256": "a09e4cf34da8b95542796de6216516e67ad77208d58d0c7aec2e527c6c1e27fb",
- "novidades": "Câmbio mais rápido, ré só com o carro parado e pés ligados aos pedais."
+ "sha256": "ab204c384e9725df7ce281c983c5c1142c62d58354af343f783e50187c746348",
+ "novidades": "Copiloto pede a velocidade real de cada curva. Nova barra de direção em Configurações, Controle."
 }
