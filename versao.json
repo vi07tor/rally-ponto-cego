@@ -1,7 +1,7 @@
 {
- "versao": "2.4",
- "arquivo": "versoes/Rally-Ponto-Cego-2.4.apk",
+ "versao": "2.4.1",
+ "arquivo": "versoes/Rally-Ponto-Cego-2.4.1.apk",
  "tamanho": 1475080,
- "sha256": "01f544879d8b0c143d8580d531eda04afdafffba389cbb40f884fb9da6cf3947",
- "novidades": "Visão mais longa, árvores sem surgir do nada e menos travadas. Medidor de fluidez em Configurações."
+ "sha256": "3a9b446d4239105635fe61b848fa111b9becef3c60002c45e5c2b519df3b038a",
+ "novidades": "Barra de direção: encoste o polegar em qualquer lugar do canto esquerdo e arraste só 1 cm."
 }
