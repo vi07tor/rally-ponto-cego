@@ -1,7 +1,7 @@
 {
- "versao": "1.6.1",
- "arquivo": "versoes/Rally-Ponto-Cego-1.6.1.apk",
- "tamanho": 536248,
- "sha256": "68ec991d08414f42047d68a0d13b2cfb369787977fc07335546fad88259f1203",
- "novidades": "Atualização pelo próprio jogo. Rivais, primeira corrida guiada e dano visível"
+ "versao": "1.7",
+ "arquivo": "versoes/Rally-Ponto-Cego-1.7.apk",
+ "tamanho": 1405111,
+ "sha256": "bdfa18904cde017238f8498f18f5887f08c97d97b29e738584c5dc5b1b989d23",
+ "novidades": "Logo e ícone novos. Seis carrocerias diferentes, rivais que derrapam, rodam e saem da pista, e som de motor de verdade"
 }
