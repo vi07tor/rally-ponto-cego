@@ -1,7 +1,7 @@
 {
- "versao": "2.3",
- "arquivo": "versoes/Rally-Ponto-Cego-2.3.apk",
- "tamanho": 1470916,
- "sha256": "ab204c384e9725df7ce281c983c5c1142c62d58354af343f783e50187c746348",
- "novidades": "Copiloto pede a velocidade real de cada curva. Nova barra de direção em Configurações, Controle."
+ "versao": "2.4",
+ "arquivo": "versoes/Rally-Ponto-Cego-2.4.apk",
+ "tamanho": 1475080,
+ "sha256": "01f544879d8b0c143d8580d531eda04afdafffba389cbb40f884fb9da6cf3947",
+ "novidades": "Visão mais longa, árvores sem surgir do nada e menos travadas. Medidor de fluidez em Configurações."
 }
