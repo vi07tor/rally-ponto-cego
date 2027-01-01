@@ -1,7 +1,7 @@
 {
- "versao": "2.4.1",
- "arquivo": "versoes/Rally-Ponto-Cego-2.4.1.apk",
+ "versao": "2.4.2",
+ "arquivo": "versoes/Rally-Ponto-Cego-2.4.2.apk",
  "tamanho": 1475080,
- "sha256": "3a9b446d4239105635fe61b848fa111b9becef3c60002c45e5c2b519df3b038a",
- "novidades": "Barra de direção: encoste o polegar em qualquer lugar do canto esquerdo e arraste só 1 cm."
+ "sha256": "001c266bf3a2f70a0a801d713f717b15d1c894966363de6c3805bb7a6722c770",
+ "novidades": "Carro mais firme nas curvas com as setas. O drift de propósito continua, com seta segurada ou freio de mão."
 }
