@@ -1,7 +1,7 @@
 {
- "versao": "2.0",
- "arquivo": "versoes/Rally-Ponto-Cego-2.0.apk",
- "tamanho": 1458496,
- "sha256": "a9fce4423fcf1aa4936d4a2d6c4fc32a6c6d832883fe01fcb799c61a432a6e05",
- "novidades": "Floresta nova e fechada, com várias espécies, samambaias, folhas no chão, raios de luz e som de mata. Nas curvas, segurar a seta agora faz o carro fechar: os pneus mordem mais e o acelerador alivia sozinho."
+ "versao": "2.1",
+ "arquivo": "versoes/Rally-Ponto-Cego-2.1.apk",
+ "tamanho": 1462658,
+ "sha256": "194b10679f641f808855065dc15296b35c99af418e8dff52d3407ff941601f55",
+ "novidades": "Som do motor refeito do zero: ronco de seis cilindros turbo calculado em tempo real, golpes do compressor nas trocas, estouros no escape, motor que sofre na subida e som próprio para cada carro."
 }
