@@ -1,7 +1,7 @@
 {
- "versao": "1.9",
- "arquivo": "versoes/Rally-Ponto-Cego-1.9.apk",
- "tamanho": 1437947,
- "sha256": "48a97230fe96cb198d944b96e97ead598aa1e70147838d441ad5912db21c3f41",
- "novidades": "Carro todo novo nos seis modelos: carroceria, rodas de terra, suspensão que trabalha, luz de freio e ré, pintura de prova, e lama, poeira e amassados que aparecem durante a corrida."
+ "versao": "2.0",
+ "arquivo": "versoes/Rally-Ponto-Cego-2.0.apk",
+ "tamanho": 1458496,
+ "sha256": "a9fce4423fcf1aa4936d4a2d6c4fc32a6c6d832883fe01fcb799c61a432a6e05",
+ "novidades": "Floresta nova e fechada, com várias espécies, samambaias, folhas no chão, raios de luz e som de mata. Nas curvas, segurar a seta agora faz o carro fechar: os pneus mordem mais e o acelerador alivia sozinho."
 }
