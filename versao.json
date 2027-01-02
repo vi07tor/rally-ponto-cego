@@ -1,7 +1,7 @@
 {
- "versao": "2.5",
- "arquivo": "versoes/Rally-Ponto-Cego-2.5.apk",
- "tamanho": 988378,
- "sha256": "9858baced8531d780b7722d7d2e13098102441713b2083bf1444063e4db814bb",
- "novidades": "Visual novo em todas as telas: menus, opções, garagem, carreira e corrida. Sua carreira continua igual."
+ "versao": "2.6",
+ "arquivo": "versoes/Rally-Ponto-Cego-2.6.apk",
+ "tamanho": 1033503,
+ "sha256": "e2fec3a0743fb312f32f1766898ff9a2b408bc6a5e7f0e9514ac422522d3c2dc",
+ "novidades": "Texturas novas na estrada, na mata, no céu e na cabine. A mata ao fundo ficou cheia. Sua carreira continua."
 }
