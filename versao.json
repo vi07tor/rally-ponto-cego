@@ -1,7 +1,7 @@
 {
- "versao": "2.4.3",
- "arquivo": "versoes/Rally-Ponto-Cego-2.4.3.apk",
- "tamanho": 1479176,
- "sha256": "536384bf0de1c4cf9d8466fe5430f1ecfe337668df977bd2942e1940fa1ec5e5",
- "novidades": "Corrigido: o jogo congelava nos campeonatos e eventos de Elite. Sua carreira continua igual."
+ "versao": "2.5",
+ "arquivo": "versoes/Rally-Ponto-Cego-2.5.apk",
+ "tamanho": 988378,
+ "sha256": "9858baced8531d780b7722d7d2e13098102441713b2083bf1444063e4db814bb",
+ "novidades": "Visual novo em todas as telas: menus, opções, garagem, carreira e corrida. Sua carreira continua igual."
 }
